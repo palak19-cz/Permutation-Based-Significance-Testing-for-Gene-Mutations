@@ -1,9 +1,9 @@
 # Non-Parametric Hypothesis Testing for Categorical Genomics
 
 ## Project Overview
-This repository contains a research-oriented computational pipeline designed to address **P-value inflation** and **stochastic noise** in categorical biological datasets. 
+This repository contains a research-oriented computational pipeline designed to address "P-value inflation" and "stochastic noise" in categorical biological datasets. 
 
-Standard frequentist tests (like Chi-Square) often fail when applied to small-sample genomic data because they rely on asymptotic assumptions. This project implements a **Monte Carlo Permutation Test** to generate an empirical null distribution, providing a more robust validation of biological hypotheses.
+Standard frequentist tests (like Chi-Square) often fail when applied to small-sample genomic data because they rely on asymptotic assumptions. This project implements a "Monte Carlo Permutation Test" to generate an empirical null distribution, providing a more robust validation of biological hypotheses.
 
 ## Features
 - Stochastic Engine: 10,000+ iterations to simulate random biological fluctuations.
